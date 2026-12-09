@@ -2,7 +2,7 @@
   "name": "@datadayrepos/ddtw-vue",
   "type": "module",
   "version": "0.1.13",
-  "packageManager": "pnpm@8.9.0",
+  "packageManager": "pnpm@10.34.9",
   "author": "datadayrepos",
   "license": "MIT",
   "sideEffects": false,
